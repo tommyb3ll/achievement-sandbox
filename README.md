@@ -2,7 +2,7 @@
 
 <br>
 
-<samp>making a calculator do things it wasn't built for.</samp>
+<samp>so far just some calculator stuff. more to come</samp>
 
 <br><br>
 
